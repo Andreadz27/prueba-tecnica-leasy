@@ -4,6 +4,7 @@
 - Rama `qa-test`, commit `8af3062`, levantada con `npm run dev`
 - Frontend `http://127.0.0.1:4173`, API mock `http://127.0.0.1:8787`
 - Node 22, Google Chrome (Linux), zona horaria America/Lima, fecha de prueba 13-dic-2026
+- Suite Cypress ejecutada en Windows, Cypress 15.13.0 con Electron (el navegador por defecto de `cypress run`), 15-dic-2026: los bugs automatizados se reproducen también ahí
 - Estado inicial: demo reseteada (`POST /api/dev/reset`)
 
 **Criterios:** severidad = impacto técnico/negocio (Crítica, Alta, Media, Baja). Prioridad = urgencia de corrección (P1 antes del próximo release, P2 siguiente sprint, P3 backlog). Las capturas están en `candidate-submission/evidence/`.

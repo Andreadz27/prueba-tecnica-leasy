@@ -2,7 +2,7 @@
 
 **Candidata:** Darly Andrea Díaz Doria
 **Objeto de prueba:** mini app "Mesa de operaciones Leasy" (rama `qa-test`, commit `8af3062`)
-**Ambiente:** local — frontend `http://127.0.0.1:4173`, API mock `http://127.0.0.1:8787`, Node 22, Google Chrome (Linux)
+**Ambiente:** local — frontend `http://127.0.0.1:4173`, API mock `http://127.0.0.1:8787`, Node 22, Google Chrome (Linux) para la exploración. Suite Cypress ejecutada en Windows, Cypress 15.13.0 con Electron (el navegador por defecto de `cypress run`), 15-dic-2026
 
 ## Alcance
 

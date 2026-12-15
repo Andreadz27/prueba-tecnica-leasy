@@ -49,7 +49,7 @@ npx cypress run --expose skipKnownBugs=true
 
 Uso `Cypress.expose()` en lugar de `Cypress.env()` porque el proyecto viene configurado con `allowCypressEnv: false`. No toqué esa configuración.
 
-**Resultado esperado con la app tal como está:**
+**Resultado obtenido con la app tal como está** (Windows, Cypress 15.13.0 con Electron (el navegador por defecto de `cypress run`), 15-dic-2026):
 
 | Spec | Pasan | Fallan (bugs) |
 | --- | --- | --- |
